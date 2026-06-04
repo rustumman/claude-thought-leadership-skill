@@ -17,13 +17,13 @@ Everything in the output traces directly to your answers. Nothing generic.
 ## Installation
 
 ```
-/plugin install YOUR_GITHUB_USERNAME/claude-thought-leadership-skill@claude-plugins-official
+/plugin install rustumman/claude-thought-leadership-skill@claude-plugins-official
 ```
 
 Or install directly from GitHub:
 
 ```
-/plugin install YOUR_GITHUB_USERNAME/claude-thought-leadership-skill
+/plugin install rustumman/claude-thought-leadership-skill
 ```
 
 ## Usage
